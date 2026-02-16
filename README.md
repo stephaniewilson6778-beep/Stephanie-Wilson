@@ -1,11 +1,28 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# 🚀 ShopNest Deployment Guide
 
-  <h1>Built with AI Studio</h2>
+This app is built with React, Tailwind CSS, and Google Gemini API.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🛠️ Local Development
+1. Install dependencies: `npm install`
+2. Start the dev server: `npm run dev`
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 🌐 Hosting on Vercel (Recommended)
+1. Push your code to a **GitHub** repository.
+2. Go to [Vercel.com](https://vercel.com) and click **"Add New" > "Project"**.
+3. Import your repository.
+4. **Environment Variables**:
+   - In the project settings, add a new variable.
+   - Key: `API_KEY`
+   - Value: `[Your-Gemini-API-Key]`
+5. Click **Deploy**.
 
-</div>
+## ☁️ Hosting on Netlify
+1. Connect your GitHub to [Netlify](https://netlify.com).
+2. Select this project.
+3. In "Site Configuration" > "Environment Variables", add your `API_KEY`.
+4. Build command: `npm run build`
+5. Publish directory: `dist`
+
+## 🔒 Security Note
+For production, ensure your API key is restricted to your domain in the [Google AI Console](https://aistudio.google.com/app/apikey).

@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ShopNest",
+  "description": "A premium e-commerce experience with a blue and white aesthetic, featuring an AI-powered shopping assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
